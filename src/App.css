@@ -1,0 +1,206 @@
+.app-wrap{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+  min-height: 100vh;
+  font-family: sans-serif;
+}
+
+.app-header{
+  width: 100%;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-sizing: border-box;
+}
+
+.app-header h2{
+  color: #0063a0;
+  font-weight: 1000;
+  font-style: oblique;
+  margin: 0;
+}
+
+.auth-menu{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.welcome-msg{
+  font-weight: bold;
+  color: black;
+}
+
+.login-nav-btn{
+  background-color: #333333;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-nav-btn:hover{
+  background-color: #545454;
+}
+
+.logout-btn{
+  background-color: #333333;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.logout-btn:hover{
+  background-color: #545454;
+}
+
+.view-container{
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-box{
+  width: 100%;
+  background-color: white;
+  padding: 20px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  display: flex;
+  gap: 10px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #ddd;
+}
+
+.input-box input, .input-box select{
+  flex: 1;
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+  outline: none;
+  border-radius: 30px;
+  background-color: #f7f7f7;
+}
+
+.add-btn{
+  padding: 0 20px;
+  background-color: #0182c4;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-btn:hover{
+  background-color: #006ba0
+}
+
+.todo-board{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-box{
+  width: 100%;
+  max-width: 400px;
+  background-color: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-box{
+  width: 100%;
+  background-color: #f6f6f6;
+  height: 50px;
+  border-radius: 30px;
+  margin-bottom: 25px;
+}
+
+.login-box button{
+  width: 50%;
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+  border-radius: 30px;
+  border: none;
+  background-color: #f6f6f6;
+  color: black;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.login-box .login-box-1-1{
+  background-color: #333333;
+  color: white;
+}
+
+.login-box .login-box-2-1{
+  background-color: #333333;
+  color: white;
+}
+
+.auth-box h3{
+  color: #0063a0;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-box input{
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  margin-bottom: 10px;
+}
+
+.auth-box input:hover{
+  background-color: #ededed;
+}
+
+.auth-box input:focus{
+  border-color: #0063a0;
+}
+
+.primary-btn{
+  padding: 12px;
+  background-color: #333333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.primary-btn:hover{
+  background-color: #4f4f4f;
+}
+
+.text-btn{
+  background-color: none;
+  border: none;
+  color: #333333;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: underline;
+}

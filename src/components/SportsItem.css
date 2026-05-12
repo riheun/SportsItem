@@ -1,0 +1,111 @@
+.todo-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.todo-item:hover{
+    transform: translateY(-10px);
+    border-bottom: 7px solid #ddd;
+}
+
+.todo-content{
+    width: 80%;
+}
+
+.todo-content h3{
+    width: 40%;
+    float: left;
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+.todo-content span{
+    float: left;
+    text-align: center;
+    width: 10%;
+    text-align: center;
+    margin-top: 23px;
+    font-size: 18px;
+    border-bottom: 2px solid #ddd;
+    margin-right: 70px;
+    box-sizing: border-box;
+    margin-left: 10px;
+}
+
+.todo-content strong{
+    float: left;
+    line-height: 70px;
+    font-weight: normal;
+}
+
+.type{
+    font-weight: bold;
+    color: #0b779f;
+}
+
+.admin-actions{
+    display: flex;
+    gap: 8px;
+}
+
+.edit-mode{
+    position: relative;
+}
+
+.edit-mode input{
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    outline: none;
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    text-align: center;
+    background-color: #f7f7f7;
+
+}
+
+.save-btn{
+    position: absolute;
+    right: -80px;
+    top: 15px;
+
+}
+
+.edit-btn, .save-btn{
+    background-color: rgb(181, 181, 181);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.edit-btn:hover{
+    background-color: rgb(143, 143, 143);
+}
+
+.save-btn:hover{
+    background-color: rgb(143, 143, 143);
+}
+
+.delete-btn{
+    background-color: #0182c4;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.delete-btn:hover{
+    background-color: #005986;
+}
